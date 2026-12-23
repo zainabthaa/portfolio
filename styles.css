@@ -419,3 +419,8 @@ footer{padding:50px 0 40px;color:var(--subtle);font-size:13.5px;text-align:cente
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
   html{scroll-behavior:auto}.reveal{opacity:1;transform:none}
 }
+
+/* capstone diagrams: taller frame so the labels stay readable */
+.visual .frames:has(.diagram){aspect-ratio:6/5}
+.slide-in>*,.metric{min-width:0}
+@media (max-width:480px){.metric{padding:12px 10px}.metric b{font-size:21px}}
